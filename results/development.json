@@ -1,0 +1,56 @@
+{
+  "common_issued_known": 106941,
+  "evaluation_scope": "2018\u20132020 retrospective development; original 775 lakes; common-issued known outcomes",
+  "independent_validation": false,
+  "isolated_detected": 95,
+  "isolated_missed": 580,
+  "known_rows": 109732,
+  "matched_onset_reduction": 0.14118372379778052,
+  "matched_onset_required": 0.15,
+  "metrics": {
+    "g1": {
+      "auroc": 0.9848355032404079,
+      "brier": 0.028219953345064327,
+      "macro_ap": 0.67436818555826,
+      "micro_ap": 0.9229323162636867
+    },
+    "g1a50": {
+      "auroc": 0.9847875678870951,
+      "brier": 0.028554010306403328,
+      "macro_ap": 0.680568913424436,
+      "micro_ap": 0.9219833691762447
+    },
+    "g1a75": {
+      "auroc": 0.9848207099352343,
+      "brier": 0.02846870024072728,
+      "macro_ap": 0.6789773739370587,
+      "micro_ap": 0.9223259944979639
+    },
+    "g4": {
+      "auroc": 0.9842982222641272,
+      "brier": 0.029071344253161154,
+      "macro_ap": 0.6766433016365059,
+      "micro_ap": 0.9195881289641332
+    },
+    "v1": {
+      "auroc": 0.9676384820182036,
+      "brier": 0.03505019981803395,
+      "macro_ap": 0.6629431755104915,
+      "micro_ap": 0.8728852561811336
+    },
+    "v2_persistence": {
+      "auroc": 0.9220336244009163,
+      "brier": 0.03782150531273641,
+      "macro_ap": 0.6058194920823059,
+      "micro_ap": 0.8314518061500149
+    },
+    "v2_reference": {
+      "auroc": 0.9676675023292847,
+      "brier": 0.0349989086077115,
+      "macro_ap": 0.6619727774557993,
+      "micro_ap": 0.8724239669668605
+    }
+  },
+  "official_epa_comparison": false,
+  "selected": "g1a75"
+}

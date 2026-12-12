@@ -1,0 +1,15 @@
+{
+  "private_research_commit": "4a57555cd10c8551e4d24d66de6628ab77e2ff08",
+  "scope": "Selected methods and aggregate excerpts; full research archive retained privately; no underlying outcome or weight files included.",
+  "source_sha256": {
+    "research/advance_stage_d1/d1_store.py": "d5a48135b678db86f7f09287510100a169552cb09a4777ac51151f097ae9125f",
+    "research/advance_stage_e1/e1_verify.py": "924a8c8707c9b3d368d591a0e393fd703477b9e075c7f23e3ebc7873ec574646",
+    "research/advance_stage_e4/calibration-v1.json": "565e0d16847fad0035dc48f98e92767a4d15dfc3d922dba9026235b03dece9ec",
+    "research/advance_stage_e4/dynamic-shift-v1.json": "dc966a1f782b1a11fa03e42f818d966edd1d43e8d2f582f2bf3d76958d538665",
+    "research/advance_stage_e4/e4_shift.py": "300b6424daa6da68152d9b9a866d43a6a0aa1e730448eba9c888a3d9d48fece3",
+    "research/advance_stage_e4/static-shift-v1.json": "7418bc8926eab64bc46d639bd72cad7dbce5d6dfa77bb016cbb853c9dca2a1ea",
+    "research/r21/r26a_analysis.py": "def10b8d30b69505eb164cf5ae030d8424e58c2617c569daf4c471c1bc068fae",
+    "research/r35/r35b-blend-v1.json": "c1820dac939ce37d07b92d88b9f8491b4983c626ee894d8ae4d524935821a881",
+    "research/r35/r35b_blend.py": "afb7f3485efed5dcc68a591f01eba84cfdecf27517351a33da22c8208f70dbe4"
+  }
+}

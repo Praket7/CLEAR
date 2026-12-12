@@ -1,0 +1,68 @@
+{
+  "additional_eligible": 1356,
+  "additional_lakes": 1410,
+  "development_calibration": {
+    "bias": -0.004328161075777185,
+    "brier": 0.02846870024072728,
+    "calibration": {
+      "descriptive_only": true,
+      "gradient_max": 3.594240241096539e-15,
+      "intercept": 0.18653573984604033,
+      "slope": 1.041552812292631
+    },
+    "ece10": 0.004328161075777183
+  },
+  "dynamic_feature_count": 374,
+  "eligible_additional_diagnostics": {
+    "any_observed_feature_outside_p01_p99": 139,
+    "any_observed_feature_outside_range": 16,
+    "complete_case_above_ref_p95": 35,
+    "distance_bins": {
+      "25-50": 106,
+      "50-100": 207,
+      "ge100": 961,
+      "lt25": 82
+    },
+    "environment_distance": {
+      "max": 2.8399692070288673,
+      "median": 0.49292221900043687,
+      "min": 0.1018317456670381,
+      "p01": 0.14790576261934402,
+      "p25": 0.3753696077374999,
+      "p75": 0.7149133082435489,
+      "p95": 1.1108879268417209,
+      "p99": 1.6065002044620513
+    },
+    "lakes": 1356,
+    "nearest_ref_km": {
+      "max": 679.4618820526973,
+      "median": 221.81648994212958,
+      "min": 2.370872650565329,
+      "p01": 8.228400412443438,
+      "p25": 84.6655137197672,
+      "p75": 355.3892393650441,
+      "p95": 528.2749393726439,
+      "p99": 576.6603813033395
+    },
+    "static_complete": 1333,
+    "structural_eligible": 1356
+  },
+  "new_cohort_accuracy": null,
+  "peer_support": {
+    "100": {
+      "new_eligible_median_neighbor_count": 0.0,
+      "new_eligible_no_neighbors": 961,
+      "reference_no_neighbors": 34
+    },
+    "300": {
+      "new_eligible_median_neighbor_count": 1.5,
+      "new_eligible_no_neighbors": 464,
+      "reference_no_neighbors": 0
+    }
+  },
+  "reference_lakes": 775,
+  "retained_lakes": 2185,
+  "retrospective_daily_products": 341,
+  "retrospective_weather_cycles": 3,
+  "structural_abstentions": 54
+}
